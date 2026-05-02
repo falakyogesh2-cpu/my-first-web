@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Human Body Learning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🧠 Human Body Learning</h1>
+    <p>Class 9 & 10 - Maharashtra Board</p>
+</header>
+
+<nav>
+    <button onclick="showSection('heart')">🫀 Heart</button>
+    <button onclick="showSection('brain')">🧠 Brain</button>
+    <button onclick="showSection('quiz')">📝 Quiz</button>
+</nav>
+
+<div class="container">
+
+<!-- HEART -->
+<section id="heart" class="card">
+<h2>🫀 Human Heart</h2>
+<img src="image/heart.png">
+
+<div class="box">
+<h3>📘 Information</h3>
+<ul>
+
+<li><b>Heart</b> is a muscular organ that works as a <b>pump</b> to circulate blood.</li>
+
+<li>It is part of the <b>circulatory system</b> and supplies oxygen and nutrients.</li>
+
+<li><b>Location:</b> Between lungs, slightly to the <b>left side</b>.</li>
+
+<li>Size is about a <b>closed fist</b>, protected by <b>rib cage</b>.</li>
+
+<li><b>Four chambers:</b>
+    <ul>
+        <li>2 <b>atria</b></li>
+        <li>2 <b>ventricles</b></li>
+    </ul>
+</li>
+
+<li><b>Right side:</b> carries <b>deoxygenated blood</b> to lungs.</li>
+
+<li><b>Left side:</b> sends <b>oxygenated blood</b> to body.</li>
+
+<li><b>Cardiac cycle:</b>
+    <ul>
+        <li><b>Systole</b> (contraction)</li>
+        <li><b>Diastole</b> (relaxation)</li>
+    </ul>
+</li>
+
+<li><b>SA node:</b> natural <b>pacemaker</b>.</li>
+
+<li><b>Circulation:</b>
+    <ul>
+        <li>Pulmonary</li>
+        <li>Systemic</li>
+    </ul>
+</li>
+
+<li><b>Heart rate:</b> ~70 bpm.</li>
+
+<li>Sound: <b>“lub-dub”</b>.</li>
+
+<li><b>Coronary arteries</b> supply blood to heart.</li>
+
+<li>Blockage → <b>heart attack</b>.</li>
+
+<li><b>Facts:</b>
+    <ul>
+        <li>First organ in fetus</li>
+        <li>Starts beating in ~3 weeks</li>
+        <li>Athletes ~40 bpm</li>
+    </ul>
+</li>
+
+<li><b>Octopus</b> has <b>three hearts</b>.</li>
+
+</ul>
+</div>
+</section>
+
+<!-- BRAIN -->
+<section id="brain" class="card hidden">
+<h2>🧠 Human Brain</h2>
+<img src="image/brain.png">
+
+<div class="box">
+<h3>📘 Information</h3>
+<ul>
+
+<li><b>Brain</b> is the control center of the body.</li>
+
+<li>Controls:
+    <ul>
+        <li>Thinking</li>
+        <li>Memory</li>
+        <li>Emotions</li>
+        <li>Movement</li>
+        <li>Breathing & heartbeat</li>
+    </ul>
+</li>
+
+<li>Part of <b>central nervous system</b>.</li>
+
+<li><b>Composition:</b>
+    <ul>
+        <li>60% fat</li>
+        <li>20% energy use</li>
+        <li>75% water</li>
+    </ul>
+</li>
+
+<li>Contains:
+    <ul>
+        <li>100,000 neurons</li>
+        <li>1 billion synapses</li>
+    </ul>
+</li>
+
+<li><b>Weight:</b> ~1.3 kg.</li>
+
+<li>Made of <b>neurons</b> and <b>glial cells</b>.</li>
+
+<li><b>Main parts:</b>
+    <ul>
+        <li>Cerebrum → thinking</li>
+        <li>Cerebellum → balance</li>
+        <li>Brainstem → breathing</li>
+    </ul>
+</li>
+
+<li><b>Lobes:</b>
+    <ul>
+        <li>Frontal</li>
+        <li>Parietal</li>
+        <li>Temporal</li>
+        <li>Occipital</li>
+    </ul>
+</li>
+
+<li><b>Protection:</b>
+    <ul>
+        <li>Skull</li>
+        <li>Meninges</li>
+        <li>Cerebrospinal fluid</li>
+    </ul>
+</li>
+
+<li>Essential for <b>survival</b>.</li>
+
+</ul>
+</div>
+
+<div class="box">
+<h3>🧬 Neuron Diagram</h3>
+<img src="image/neuron.jpg">
+<p>
+<b>Neuron</b> is the basic unit of nervous system.<br>
+<b>Dendrites</b> receive signals.<br>
+<b>Axon</b> sends signals.<br>
+Communication happens through <b>synapses</b>.
+</p>
+</div>
+
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="card hidden">
+<h2>📝 Quiz</h2>
+
+<select id="organSelect" onchange="loadQuiz()">
+    <option value="heart">Heart Quiz</option>
+    <option value="brain">Brain Quiz</option>
+</select>
+
+<div id="quizBox"></div>
+
+<button onclick="submitQuiz()">Submit</button>
+<button onclick="loadQuiz()">New Quiz</button>
+
+<h3 id="result"></h3>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
